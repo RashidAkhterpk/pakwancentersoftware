@@ -1,0 +1,210 @@
+/* @media only screen and (max-width: 480px) {
+    body {
+        background-color: rgb(204, 12, 12);
+    }
+}
+
+@media (min-width: 481px) and (max-width: 768px) {
+
+    body {
+        background-color: black;
+    }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+
+    body {
+        background-color: green;
+    }
+}
+
+@media (min-width: 1025px) and (max-width: 2000px) {
+
+    body {
+        background-color: blue;
+    }
+} */
+
+* {
+    margin: 0;
+    padding: 0;
+    color: blue;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.TopImages {
+    width: 250px;
+    height: 250px;
+    display: flex;
+}
+
+.logo {
+    width: 100%;
+    height: 25%;
+    display: inline-flex;
+    position: absolute;
+}
+
+.imglogo {
+    border-radius: 50%;
+    border: 2px solid orangered;
+    margin-left: 10%;
+}
+
+h1 {
+    text-align: center;
+    font-size: 50px;
+}
+
+.Intro {
+    text-align: center;
+    font-size: 25px;
+    margin-top: 100px;
+    margin-bottom: 100px;
+}
+
+.container_fluid {
+    width: 100%;
+}
+
+.Cards {
+    display: flex;
+    margin-left: "20px !Important";
+}
+
+.card {
+    margin-left: "20px !Important";
+}
+
+.card:hover {
+    transform: scale(1.1);
+}
+
+.carousel-item {
+    height: 500px;
+}
+
+
+.carousel-item img {
+    height: 500px;
+}
+
+.wedding {
+    text-align: center;
+}
+
+.menhdi {
+    text-align: center;
+}
+
+img {
+    width: 100%;
+
+}
+
+.Images {
+    width: 10%;
+    height: 10%;
+    padding: 1%;
+}
+
+.carousel-inner {
+    position: relative;
+    top: 40px;
+    width: 70%;
+    margin-left: 14%;
+}
+
+.box {
+    background-color: orange;
+}
+
+.container-fluid {
+    background-color: orange;
+}
+
+.Img {
+    width: 24%;
+    height: 24%;
+    border-radius: 10px 10px;
+    transform: rotate(10deg);
+}
+
+.containerfoot {
+    background-color: orange;
+}
+
+.content {
+    display: inline-block;
+}
+
+.cat {
+    background-color: orange;
+    height: 20%;
+}
+
+.con1 {
+    position: relative;
+    top: 10px;
+}
+
+.col1 img {
+    height: 100%;
+    width: 100%;
+    border-radius: 50%;
+}
+
+.footer {
+    display: flex;
+    width: 95%;
+    padding-top: 1%;
+    padding-left: 5%;
+    font-family: 'Times New Roman', Times, serif;
+    height: 160px;
+    color: black;
+}
+
+.col1 {
+    width: 25%;
+    padding-right: 18%;
+}
+
+.col2 {
+    width: 25%;
+    padding-right: 18%;
+}
+
+.col3 {
+    width: 25%;
+    padding-right: 10%;
+}
+
+video {
+    width: 100%;
+    height: 50%;
+    padding-left: 3%;
+    padding-right: 3%;
+}
+
+table img {
+    height: 50%;
+}
+
+.blank {
+    background-color: white;
+    height: 10%;
+    border: 5px solid white;
+}
+
+.card1 .card-body a img {
+    height: 25%;
+    width: 25%;
+    border-radius: 50%;
+}
+
+.myFoot{
+    padding-top: 1%;
+    height: 20%;
+     width: 80%;
+     text-align: left;
+}

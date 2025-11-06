@@ -1,0 +1,35 @@
+*{
+    /* background-color: orangered; */
+    color: blue;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.heading{
+    text-align: center;
+}
+
+.card{
+    display: inline-block;
+    margin: 20px;
+    margin-left: 25%;
+    box-shadow: 10px 10px orange;
+    font-size: 25px;
+}
+
+.Container{
+    background-color: white;
+    background-image: url(Logo.jpg);
+}
+
+h1, h3{
+font-size: 35px;
+}
+
+/* .collapse{
+    background-color: orange;
+    height: 60px;
+} */
+
+.container-fluid{
+    background-color: orange;
+}

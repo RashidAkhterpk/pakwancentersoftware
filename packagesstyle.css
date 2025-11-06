@@ -1,0 +1,23 @@
+*{
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+img:hover{
+   transform: scale(1.1);
+}
+
+.container-fluid{
+    background-color: orange;
+}
+
+h1{
+    color: blue;
+        background-color: orange;
+}
+
+p{
+    color: blue;
+    font-size: large;
+    background-color: orange;
+}
